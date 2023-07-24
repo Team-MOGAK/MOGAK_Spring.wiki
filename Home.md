@@ -21,7 +21,7 @@ ex) [Docs] : Note 작성 (#1)
 ## Branch 규칙
 
  ```
-{feat}/{issue-number}-{feature-name}
+{feature}/{issue-number}-{feature-name}
 
  ```
 main - 배포용<br>
