@@ -24,3 +24,5 @@ ex) [Docs] : Note 작성 (#1)
 {feat}/{issue-number}-{feature-name}
 
  ```
+main - 배포용
+develop - 개발용
