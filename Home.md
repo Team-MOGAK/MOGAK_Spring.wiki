@@ -24,5 +24,8 @@ ex) [Docs] : Note 작성 (#1)
 {feature}/{issue-number}-{feature-name}
 
  ```
-main - 배포용<br>
+![image](https://techblog.woowahan.com/wp-content/uploads/img/2017-10-30/git-flow_overall_graph.png)
+
+main - 출시용<br>
+release - 배포용<br>
 develop - 개발용
